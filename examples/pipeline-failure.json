@@ -1,0 +1,54 @@
+{
+  "slug": "example-pipeline-failure",
+  "title": "Find the hidden\ncause of a failing\npipeline",
+  "options": [
+    {
+      "label": "A", "tier": "simple", "theme": "neutral", "red": true,
+      "scene": [
+        {"t":"slab","x":-0.6,"y":-0.6,"z":-0.14,"w":5.2,"d":3.2,"h":0.14},
+        {"t":"cube","kind":"blue-solid","x":0,"y":0.2,"s":1},
+        {"t":"cube","kind":"layers-filled","x":2,"y":0.2,"s":1},
+        {"t":"cube","kind":"red","x":4,"y":0.2,"s":1},
+        {"t":"link","from":[1,0.7,0],"to":[2,0.7,0]},
+        {"t":"link","from":[3,0.7,0],"to":[4,0.7,0],"red":true},
+        {"t":"icon","kind":"check","at":[0.5,0.7,1.5]},
+        {"t":"icon","kind":"warning","at":[4.5,0.7,1.5]}
+      ]
+    },
+    {
+      "label": "B", "tier": "medium", "theme": "light", "red": true,
+      "scene": [
+        {"t":"slab","x":-0.6,"y":-0.6,"z":-0.14,"w":5.2,"d":5.2,"h":0.14},
+        {"t":"cube","kind":"blue-solid","x":0,"y":0.2,"s":1},
+        {"t":"cube","kind":"layers-filled","x":2,"y":0.2,"s":1},
+        {"t":"cube","kind":"red","x":4,"y":0.2,"s":1},
+        {"t":"link","from":[1,0.7,0],"to":[2,0.7,0]},
+        {"t":"link","from":[3,0.7,0],"to":[4,0.7,0],"red":true},
+        {"t":"cyl","x":3.0,"y":2.9,"r":0.62,"h":0.95,"ghost":true,"bands":[0.33,0.66]},
+        {"t":"link","from":[4.5,1.2,0],"to":[3.3,2.6,0],"red":true},
+        {"t":"icon","kind":"cross","at":[3.0,2.9,2.0]},
+        {"t":"icon","kind":"check","at":[0.5,0.7,1.5]},
+        {"t":"icon","kind":"warning","at":[4.5,0.7,1.5]}
+      ]
+    },
+    {
+      "label": "C", "tier": "rich", "theme": "dark", "red": true,
+      "scene": [
+        {"t":"slab","x":-0.6,"y":-0.6,"z":-0.14,"w":5.2,"d":5.2,"h":0.14},
+        {"t":"cube","kind":"blue-solid","x":0,"y":0,"s":0.9},
+        {"t":"cube","kind":"layers","x":0,"y":1.4,"s":0.9},
+        {"t":"cube","kind":"glow","x":1.8,"y":0.7,"s":0.9},
+        {"t":"cube","kind":"layers-filled","x":3.2,"y":0,"s":0.9},
+        {"t":"cube","kind":"red","x":3.2,"y":1.6,"s":0.9},
+        {"t":"cube","kind":"grey","x":1.0,"y":3.2,"s":0.7},
+        {"t":"cube","kind":"grey","x":2.2,"y":3.2,"s":0.7},
+        {"t":"cube","kind":"ghost","x":3.4,"y":3.4,"s":0.9},
+        {"t":"link","from":[0.45,0.9,0],"to":[1.8,1.15,0]},
+        {"t":"link","from":[2.7,1.15,0],"to":[3.2,0.45,0]},
+        {"t":"link","from":[2.7,1.15,0],"to":[3.2,2.05,0],"red":true},
+        {"t":"icon","kind":"sparkle","at":[2.25,1.15,2.0]},
+        {"t":"icon","kind":"warning","at":[3.65,2.05,1.6]}
+      ]
+    }
+  ]
+}
